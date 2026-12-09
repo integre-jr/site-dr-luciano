@@ -11,7 +11,9 @@
   <meta property="og:title" content="Dr. Luciano Rangel Brasil — Mastologia, Cirurgia Ginecológica e Oncoginecologia" />
   <meta property="og:description" content="Atendimento humanizado, ciência e tecnologia a serviço da saúde da mulher, em Florianópolis." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="imagens/logo-completo.png" />
+  <meta property="og:url" content="https://drlucianorangel.com.br/" />
+  <meta property="og:image" content="https://drlucianorangel.com.br/imagens/hero-luciano.webp" />
+  <link rel="canonical" href="https://drlucianorangel.com.br/" />
 
   <link rel="icon" type="image/png" href="imagens/logo-simbolo.png" />
 
@@ -38,11 +40,9 @@
         <span class="topbar__divider"></span>
         <span><i class="fa-solid fa-laptop-medical"></i> Atendimento presencial e por telemedicina</span>
       </div>
-      <!-- PENDENTE: links das redes sociais (Instagram, Facebook, LinkedIn) — tirar os que ele não usa -->
       <div class="topbar__social">
-        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/drlucianorangel" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/drlucianorangel" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
       </div>
     </div>
   </div>
@@ -97,8 +97,8 @@
           Atendimento humanizado, <span>ciência</span> e tecnologia a serviço da sua saúde
         </h1>
         <p class="hero__subtitle">
-          <strong>Dr. Luciano Rangel Brasil</strong> — Médico especialista em
-          Mastologia, Cirurgia Ginecológica e Oncoginecologia, em Florianópolis.
+          <strong>Dr. Luciano Rangel Brasil</strong> — Mais de 20 anos de experiência. Especialista em
+          Mastologia, Ginecologia e Oncoginecologia, em Florianópolis.
           Acolhimento, prevenção e tratamento com técnicas cirúrgicas modernas e minimamente invasivas.
         </p>
 
@@ -122,9 +122,7 @@
 
       <div class="hero__media" data-animate="right">
         <div class="hero__photo">
-          <!-- PENDENTE: foto principal do Dr. Luciano (retrato profissional), salvar como imagens/hero-luciano.jpg -->
-          <img src="imagens/hero-luciano.jpg" alt="Dr. Luciano Rangel Brasil"
-               data-fallback="Foto principal do Dr. Luciano (retrato profissional)" />
+          <img src="imagens/hero-luciano.webp" alt="Dr. Luciano Rangel Brasil, de jaleco, no consultório" width="1600" height="1600" />
         </div>
 
         <div class="hero__floating hero__floating--1">
@@ -179,17 +177,14 @@
     <div class="container sobre__inner">
       <div class="sobre__media" data-animate="left">
         <div class="sobre__photo">
-          <!-- PENDENTE: foto do Dr. Luciano em atendimento (jaleco ou clínica), salvar como imagens/sobre-luciano.jpg -->
-          <img src="imagens/sobre-luciano.jpg" alt="Dr. Luciano Rangel Brasil em atendimento"
-               data-fallback="Foto do Dr. Luciano (atendimento, jaleco ou clínica)" />
+          <img src="imagens/sobre-luciano.jpg" alt="Dr. Luciano Rangel Brasil no consultório" width="739" height="1600" loading="lazy" />
         </div>
       </div>
 
       <div class="sobre__content" data-animate="right">
         <span class="eyebrow"><i class="fa-solid fa-ribbon"></i> Conheça o Dr. Luciano</span>
         <h2 class="section__title">Uma vocação dedicada à <span>saúde da mulher</span></h2>
-        <!-- PENDENTE: números do CRM/SC e do RQE (obrigatórios pela Res. CFM 2.336/2023) -->
-        <p class="sobre__registro">Dr. Luciano Rangel Brasil · <span class="pendente">CRM/SC [número]</span> · <span class="pendente">RQE [número]</span></p>
+        <p class="sobre__registro">Dr. Luciano Rangel Brasil · CRM-SC 10.253 · RQE Ginecologia 4650 · RQE Mastologia 4788</p>
 
         <p>
           Médico formado pela <strong>Escola Paulista de Medicina, da Universidade Federal de São Paulo
@@ -432,6 +427,30 @@
     </div>
   </section>
 
+  <!-- ===================== GALERIA ===================== -->
+  <section class="gal section" id="galeria">
+    <div class="container">
+      <div class="section__head" data-animate="up">
+        <span class="eyebrow"><i class="fa-solid fa-camera"></i> Galeria</span>
+        <h2 class="section__title">Na <span>prática</span></h2>
+      </div>
+
+      <div class="dep__slider" data-animate="up">
+        <div class="dep__track gal__track" id="galTrack" tabindex="0" aria-label="Galeria de fotos">
+          <figure class="gal__item"><img src="imagens/galeria-equipe.jpg" alt="Equipe em cirurgia por vídeo-laparoscopia, com o monitor da câmera ao fundo" width="1600" height="720" loading="lazy" /></figure>
+          <figure class="gal__item"><img src="imagens/galeria-centro-cirurgico.jpg" alt="Dr. Luciano no centro cirúrgico" width="1173" height="1026" loading="lazy" /></figure>
+          <figure class="gal__item"><img src="imagens/galeria-cirurgia.jpg" alt="Dr. Luciano durante cirurgia minimamente invasiva" width="720" height="1600" loading="lazy" /></figure>
+        </div>
+
+        <div class="dep__controls">
+          <button type="button" class="dep__btn" id="galPrev" aria-label="Foto anterior"><i class="fa-solid fa-arrow-left"></i></button>
+          <div class="dep__dots" id="galDots"></div>
+          <button type="button" class="dep__btn" id="galNext" aria-label="Próxima foto"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== DEPOIMENTOS ===================== -->
   <section class="dep section section--alt" id="depoimentos">
     <div class="container">
@@ -440,68 +459,83 @@
         <p class="section__lead">Histórias reais de acolhimento, cuidado e confiança.</p>
       </div>
 
-      <!-- PENDENTE: o cliente vai mandar ~5 depoimentos, com as iniciais de cada paciente.
-           Os 4 abaixo são os do protótipo e ficam até lá. -->
       <div class="dep__slider" data-animate="up">
         <div class="dep__track" id="depTrack" tabindex="0" aria-label="Depoimentos">
 
           <article class="dep__card">
             <i class="fa-solid fa-quote-left dep__quote" aria-hidden="true"></i>
             <div class="dep__stars" aria-label="5 estrelas"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-            <p class="dep__text">
-              Quando procuramos uma mão que segure a sua e diga 'vamos juntos por aqui', precisamos
-              encontrar acolhimento e conhecimento — esse primeiro passo já é parte do tratamento.
-              Encontrei no Dr. Luciano essa pessoa, que direciona com precisão e amabilidade, sem perder o
-              compromisso de informar. Cuidadoso e comprometido, está sempre atento e disponível. Que sorte
-              conhecer um ser humano de primeira grandeza e de alma angelical como o Dr. Luciano Rangel.
-            </p>
+            <div class="dep__text">
+              <p>Dr Luciano Rangel é um dos melhores médicos que já conheci. Humano, preparado, atualizado e
+              cuidadoso, fez minha cirurgia de histerectomia e a recuperação está sendo excelente. Recomendo muito!</p>
+            </div>
             <div class="dep__author">
-              <span class="dep__avatar pendente">?</span>
-              <div><strong class="pendente">[Iniciais]</strong><small>Paciente</small></div>
+              <span class="dep__avatar">MS</span>
+              <div><strong>M.S.</strong><small>Paciente</small></div>
             </div>
           </article>
 
           <article class="dep__card">
             <i class="fa-solid fa-quote-left dep__quote" aria-hidden="true"></i>
             <div class="dep__stars" aria-label="5 estrelas"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-            <p class="dep__text">
-              Excelente profissional. Sempre tive muita dificuldade em encontrar um ginecologista; depois
-              que consultei com o Dr. Luciano, não o troco por nada. Me sinto inteiramente acolhida em todas
-              as consultas, e ele sempre explica todo o tratamento de forma bem simples. Além de ser um ser
-              humano muito especial, atencioso e preocupado com o próximo.
-            </p>
+            <div class="dep__text">
+              <p>Dr. Luciano Rangel é um médico maravilhoso, atencioso e extremamente competente! Sempre
+              esclarece todas as minhas dúvidas com muito carinho e profissionalismo. Sou muito feliz em tê-lo
+              como meu médico, cuidando da minha saúde com tanta dedicação. Recomendo de olhos fechados!</p>
+            </div>
             <div class="dep__author">
-              <span class="dep__avatar pendente">?</span>
-              <div><strong class="pendente">[Iniciais]</strong><small>Paciente</small></div>
+              <span class="dep__avatar">ES</span>
+              <div><strong>E.S.C.</strong><small>Paciente</small></div>
             </div>
           </article>
 
           <article class="dep__card">
             <i class="fa-solid fa-quote-left dep__quote" aria-hidden="true"></i>
             <div class="dep__stars" aria-label="5 estrelas"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-            <p class="dep__text">
-              O Dr. Luciano é um excelente profissional, além de um ser humano incrível. Sabe cuidar das
-              pacientes com muito carinho, zelo e atenção.
-            </p>
+            <div class="dep__text">
+              <p>Dr Luciano é um médico com ótima escuta, bastante atencioso e proporciona consultas muito
+              acolhedoras diante de um diagnóstico difícil.</p>
+            </div>
             <div class="dep__author">
-              <span class="dep__avatar pendente">?</span>
-              <div><strong class="pendente">[Iniciais]</strong><small>Paciente</small></div>
+              <span class="dep__avatar">MB</span>
+              <div><strong>M.B.S.</strong><small>Paciente</small></div>
             </div>
           </article>
 
           <article class="dep__card">
             <i class="fa-solid fa-quote-left dep__quote" aria-hidden="true"></i>
             <div class="dep__stars" aria-label="5 estrelas"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-            <p class="dep__text">
-              Um dos melhores seres humanos que conheci. Em nenhum momento me senti uma paciente, e sim uma
-              pessoa — e ele um amigo que estaria ali para me ajudar. Fui para a primeira consulta angustiada
-              e saí com a certeza de que ficaria tudo bem. Muito atencioso e 100% disponível, era sempre um
-              alívio vê-lo nas visitas no hospital, após a cirurgia para tratar meu câncer no colo uterino.
-              Só tenho a agradecer eternamente por tudo.
-            </p>
+            <div class="dep__text">
+              <p>Procurei o Dr. Luciano para avaliar um cisto no ovário, mas a consulta foi muito além disso.
+              Durante mais de uma hora, ele investigou toda a minha história clínica, fez perguntas detalhadas,
+              ouviu atentamente cada sintoma e, principalmente, levou a sério as dores pélvicas que me
+              acompanham há tantos anos.</p>
+              <!-- Depoimento longo: o resto abre no clique para não esticar os outros cartões -->
+              <details>
+              <summary>Ler depoimento completo</summary>
+              <p>Pela primeira vez senti que um médico realmente quis entender o que estava acontecendo comigo,
+              em vez de apenas olhar um exame ou tratar um sintoma isolado. Saí da consulta me sentindo
+              acolhida, respeitada e, acima de tudo, ouvida.</p>
+              <p>Profissionais que unem conhecimento técnico, empatia e interesse genuíno pelo paciente fazem
+              toda a diferença. Sou muito grata pelo atendimento e recomendo de coração.</p>
+              </details>
+            </div>
             <div class="dep__author">
-              <span class="dep__avatar pendente">?</span>
-              <div><strong class="pendente">[Iniciais]</strong><small>Paciente</small></div>
+              <span class="dep__avatar">TT</span>
+              <div><strong>T.T.</strong><small>Paciente</small></div>
+            </div>
+          </article>
+
+          <article class="dep__card">
+            <i class="fa-solid fa-quote-left dep__quote" aria-hidden="true"></i>
+            <div class="dep__stars" aria-label="5 estrelas"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <div class="dep__text">
+              <p>Dr. Luciano é verdadeiramente o que se deve chamar por médico. Excelente profissional e humano.
+              Equipe muito profissional e atenciosa. Recomendo 100% e agradeço todos os dias de ter chegado até ele.</p>
+            </div>
+            <div class="dep__author">
+              <span class="dep__avatar">GJ</span>
+              <div><strong>G.J.</strong><small>Paciente</small></div>
             </div>
           </article>
 
@@ -514,13 +548,12 @@
         </div>
       </div>
 
-      <!-- PENDENTE: URLs das avaliações no Google (perfil da empresa) e no Doctoralia — tirar o botão que não existir -->
       <div class="dep__links" data-animate="up">
         <p>Veja mais avaliações de pacientes:</p>
-        <a href="#" class="btn btn--ghost" target="_blank" rel="noopener">
+        <a href="https://g.page/r/CW8mqLfaE2ulEBM/review" class="btn btn--ghost" target="_blank" rel="noopener">
           <i class="fa-brands fa-google"></i> Avaliações no Google
         </a>
-        <a href="#" class="btn btn--ghost" target="_blank" rel="noopener">
+        <a href="https://www.doctoralia.com.br/perfil/luciano-brasil-rangel" class="btn btn--ghost" target="_blank" rel="noopener">
           <i class="fa-solid fa-user-doctor"></i> Avaliações no Doctoralia
         </a>
       </div>
@@ -534,14 +567,13 @@
         <span class="eyebrow"><i class="fa-solid fa-location-dot"></i> Onde encontrar</span>
         <h2 class="section__title">Agende sua <span>consulta</span></h2>
         <p class="section__lead">
-          Atendimento na Clínica Viva Simon, em Florianópolis, e também por telemedicina.
+          Atendimento na Clínica Viva, em Florianópolis, e também por telemedicina.
         </p>
 
-        <!-- PENDENTE: confirmar com o cliente se o endereço continua o mesmo (só o nome da clínica mudou) -->
         <ul class="contato__list">
           <li>
             <span class="contato__ic"><i class="fa-solid fa-hospital"></i></span>
-            <div><strong>Clínica Viva Simon</strong><p>R. Lacerda Coutinho, 126 — Centro, Florianópolis/SC</p></div>
+            <div><strong>Clínica Viva</strong><p>R. Lacerda Coutinho, 126, 3º andar, sala 15 — Centro, Florianópolis/SC — CEP 88015-030</p></div>
           </li>
           <li>
             <span class="contato__ic"><i class="fa-solid fa-laptop-medical"></i></span>
@@ -570,7 +602,7 @@
 
       <div class="contato__map" data-animate="right">
         <iframe
-          title="Localização da Clínica Viva Simon"
+          title="Localização da Clínica Viva"
           src="https://www.google.com/maps?q=R.%20Lacerda%20Coutinho,%20126%20-%20Centro,%20Florian%C3%B3polis%20-%20SC&amp;output=embed"
           loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
@@ -603,11 +635,9 @@
         <p class="footer__about">
           Atendimento humanizado e tecnologia a serviço da saúde da mulher, em Florianópolis.
         </p>
-        <!-- PENDENTE: links das redes sociais -->
         <div class="footer__social">
-          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/drlucianorangel" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/drlucianorangel" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
       </div>
 
@@ -636,8 +666,8 @@
       <div class="footer__col">
         <h4>Contato</h4>
         <ul class="footer__contact">
-          <li><i class="fa-solid fa-hospital"></i> Clínica Viva Simon</li>
-          <li><i class="fa-solid fa-location-dot"></i> R. Lacerda Coutinho, 126 — Centro, Florianópolis/SC</li>
+          <li><i class="fa-solid fa-hospital"></i> Clínica Viva</li>
+          <li><i class="fa-solid fa-location-dot"></i> R. Lacerda Coutinho, 126, 3º andar, sala 15 — Centro, Florianópolis/SC — CEP 88015-030</li>
           <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/5548991661127" target="_blank" rel="noopener">(48) 99166-1127</a></li>
           <li><i class="fa-solid fa-laptop-medical"></i> Telemedicina disponível</li>
         </ul>
@@ -647,9 +677,7 @@
     <div class="footer__bottom">
       <div class="container footer__bottom-inner">
         <p>© <span id="ano">2026</span> Dr. Luciano Rangel Brasil — Todos os direitos reservados.</p>
-        <!-- PENDENTE: CRM/SC e RQE -->
-        <p>Responsável técnico: Dr. Luciano Rangel Brasil · <span class="pendente">CRM/SC [número]</span> · <span class="pendente">RQE [número]</span></p>
-        <p class="footer__note">Em memória de Sra. Maria Brasil 🎀</p>
+        <p>Responsável técnico: Dr. Luciano Rangel Brasil · CRM-SC 10.253 · RQE Ginecologia 4650 · RQE Mastologia 4788</p>
       </div>
     </div>
   </footer>

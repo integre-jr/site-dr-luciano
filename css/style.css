@@ -489,6 +489,7 @@ button { font: inherit; cursor: pointer; }
 .dep__quote { position: absolute; top: 28px; right: 32px; font-size: 2.4rem; color: var(--rosa-claro); }
 .dep__stars { display: flex; gap: 4px; margin-bottom: 16px; color: var(--rosa); font-size: .85rem; }
 .dep__text { flex: 1; color: var(--texto); font-size: .98rem; }
+.dep__text summary { cursor: pointer; color: var(--rosa); font-weight: 500; margin-bottom: 12px; }
 .dep__author { display: flex; align-items: center; gap: 12px; margin-top: 8px; padding-top: 18px; border-top: 1px solid var(--linha); }
 .dep__avatar {
   display: grid; place-items: center;
@@ -525,6 +526,11 @@ button { font: inherit; cursor: pointer; }
 .dep__dots button[aria-current="true"] { width: 28px; background: var(--rosa); }
 .dep__links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 14px; margin-top: 40px; }
 .dep__links p { width: 100%; margin: 0 0 4px; text-align: center; color: var(--texto-suave); font-size: .95rem; }
+
+/* ---------- Galeria (usa o carrossel dos depoimentos) ---------- */
+.gal__track { gap: 16px; }
+.gal__item { flex: 0 0 auto; margin: 0; scroll-snap-align: start; border-radius: var(--raio); overflow: hidden; box-shadow: var(--sombra-sm); }
+.gal__item img { display: block; height: clamp(300px, 38vw, 440px); width: auto; max-width: 85vw; object-fit: cover; }
 
 /* ---------- Contato ---------- */
 .contato__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
@@ -599,7 +605,6 @@ button { font: inherit; cursor: pointer; }
 .footer__bottom-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; }
 .footer__bottom p { margin: 0; }
 .footer__bottom .pendente { background: rgba(255, 255, 255, .06); outline-color: var(--rosa-suave); }
-.footer__note { color: var(--rosa-suave); }
 
 /* ---------- Flutuantes ---------- */
 .float-wpp {
@@ -720,8 +725,7 @@ button { font: inherit; cursor: pointer; }
   .card { padding: 28px 24px; }
   .stat { padding: 24px 12px; }
   .stat__value { font-size: 2.1rem; }
-  .dep__card { padding: 30px 22px 24px; }
-  .contato__map { height: 340px; }
+  .dep__card { padding: 30px 22px 24px; }  .contato__map { height: 340px; }
   .footer__grid { grid-template-columns: 1fr 1fr; gap: 36px 20px; }
   .footer__col:last-child { grid-column: 1 / -1; }
   .footer__bottom { padding-bottom: 96px; } /* espaço para os botões flutuantes */

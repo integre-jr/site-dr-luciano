@@ -101,41 +101,53 @@ sobreBtn.addEventListener('click', () => {
   }
 });
 
-// Carrossel de depoimentos (rolagem nativa com snap; setas e pontos só ajudam)
-const track = document.getElementById('depTrack');
-const cards = [...track.children];
-const dotsBox = document.getElementById('depDots');
-const prev = document.getElementById('depPrev');
-const next = document.getElementById('depNext');
-const passoCard = () => cards[0].offsetWidth + parseFloat(getComputedStyle(track).columnGap || 0);
-const porTela = () => Math.max(1, Math.round(track.clientWidth / passoCard()));
-const totalPaginas = () => Math.max(1, cards.length - porTela() + 1);
-const paginaAtual = () => Math.round(track.scrollLeft / passoCard());
-const irPara = (i) => track.scrollTo({ left: i * passoCard() });
+// Carrosséis de depoimentos e da galeria (rolagem nativa com snap; setas e pontos só ajudam).
+// Usa a posição de cada item, então funciona com itens de larguras diferentes (fotos).
+const carrossel = (id, rotulo) => {
+  const track = document.getElementById(id + 'Track');
+  const cards = [...track.children];
+  const dotsBox = document.getElementById(id + 'Dots');
+  const prev = document.getElementById(id + 'Prev');
+  const next = document.getElementById(id + 'Next');
+  const posicao = (c) => c.offsetLeft - cards[0].offsetLeft;
+  const maxRolagem = () => track.scrollWidth - track.clientWidth;
+  // Páginas = itens que dá para pôr no começo da tela, mais o fim da rolagem
+  const totalPaginas = () => cards.filter((c) => posicao(c) < maxRolagem() - 1).length + (maxRolagem() > 1 ? 1 : 0) || 1;
+  const paginaAtual = () => {
+    if (track.scrollLeft >= maxRolagem() - 1) return totalPaginas() - 1;
+    let melhor = 0;
+    cards.forEach((c, i) => { if (Math.abs(posicao(c) - track.scrollLeft) < Math.abs(posicao(cards[melhor]) - track.scrollLeft)) melhor = i; });
+    return melhor;
+  };
+  const irPara = (i) => track.scrollTo({ left: Math.min(posicao(cards[Math.max(0, i)]), maxRolagem()) });
 
-const montarPontos = () => {
-  dotsBox.innerHTML = '';
-  for (let i = 0; i < totalPaginas(); i++) {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.setAttribute('aria-label', 'Ir para o depoimento ' + (i + 1));
-    b.addEventListener('click', () => irPara(i));
-    dotsBox.appendChild(b);
-  }
-  atualizarControles();
+  const atualizarControles = () => {
+    const atual = paginaAtual(), total = totalPaginas();
+    [...dotsBox.children].forEach((b, i) => b.setAttribute('aria-current', i === atual));
+    prev.disabled = atual <= 0;
+    next.disabled = atual >= total - 1;
+  };
+  const montarPontos = () => {
+    dotsBox.innerHTML = '';
+    for (let i = 0; i < totalPaginas(); i++) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Ir para ' + rotulo + ' ' + (i + 1));
+      b.addEventListener('click', () => irPara(i));
+      dotsBox.appendChild(b);
+    }
+    atualizarControles();
+  };
+  prev.addEventListener('click', () => irPara(paginaAtual() - 1));
+  next.addEventListener('click', () => irPara(paginaAtual() + 1));
+  let rolando;
+  track.addEventListener('scroll', () => {
+    cancelAnimationFrame(rolando);
+    rolando = requestAnimationFrame(atualizarControles);
+  }, { passive: true });
+  window.addEventListener('resize', montarPontos);
+  window.addEventListener('load', montarPontos); // fotos mudam a largura ao carregar
+  montarPontos();
 };
-const atualizarControles = () => {
-  const atual = paginaAtual(), total = totalPaginas();
-  [...dotsBox.children].forEach((b, i) => b.setAttribute('aria-current', i === atual));
-  prev.disabled = atual <= 0;
-  next.disabled = atual >= total - 1;
-};
-prev.addEventListener('click', () => irPara(paginaAtual() - 1));
-next.addEventListener('click', () => irPara(paginaAtual() + 1));
-let rolando;
-track.addEventListener('scroll', () => {
-  cancelAnimationFrame(rolando);
-  rolando = requestAnimationFrame(atualizarControles);
-}, { passive: true });
-window.addEventListener('resize', montarPontos);
-montarPontos();
+carrossel('dep', 'o depoimento');
+carrossel('gal', 'a foto');
