@@ -159,7 +159,7 @@ button { font: inherit; cursor: pointer; }
 
 .nav { margin-left: auto; }
 .nav__list { display: flex; gap: 26px; }
-.nav__link { position: relative; font-size: .92rem; font-weight: 500; color: var(--texto); padding: 6px 0; transition: color .2s; }
+.nav__link { position: relative; white-space: nowrap; font-size: .92rem; font-weight: 500; color: var(--texto); padding: 6px 0; transition: color .2s; }
 .nav__link::after {
   content: "";
   position: absolute;
@@ -655,7 +655,7 @@ button { font: inherit; cursor: pointer; }
 /* =========================================================
    Responsivo
    ========================================================= */
-@media (max-width: 1180px) {
+@media (max-width: 1240px) {
   /* backdrop-filter prenderia o menu (position: fixed) dentro do cabeçalho */
   .header { background: var(--bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
   .header__inner { gap: 16px; }
