@@ -230,6 +230,7 @@ button { font: inherit; cursor: pointer; }
 .hero__subtitle { font-size: 1.08rem; color: var(--texto-suave); max-width: 560px; }
 .hero__subtitle strong { color: var(--azul); }
 .hero__tags { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 26px 0 34px; }
+.hero__registro { margin: -20px 0 30px; font-size: .88rem; color: var(--texto-suave); }
 .hero__tags li { display: flex; align-items: center; gap: 8px; font-weight: 500; color: var(--azul); }
 .hero__tags i {
   display: grid; place-items: center;
