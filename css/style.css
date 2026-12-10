@@ -156,6 +156,8 @@ button { font: inherit; cursor: pointer; }
 .logo__text { display: flex; flex-direction: column; line-height: 1.25; }
 .logo__text strong { font-family: var(--fonte-titulo); font-size: 1.3rem; font-weight: 600; color: var(--azul); }
 .logo__text small { font-size: .74rem; letter-spacing: .02em; color: var(--texto-suave); }
+.logo__text .logo__registro { margin-top: 3px; font-size: .66rem; letter-spacing: 0; }
+.logo__registro span { white-space: nowrap; }
 
 .nav { margin-left: auto; }
 .nav__list { display: flex; gap: 26px; }
@@ -656,7 +658,7 @@ button { font: inherit; cursor: pointer; }
 /* =========================================================
    Responsivo
    ========================================================= */
-@media (max-width: 1240px) {
+@media (max-width: 1260px) {
   /* backdrop-filter prenderia o menu (position: fixed) dentro do cabeçalho */
   .header { background: var(--bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
   .header__inner { gap: 16px; }
@@ -708,7 +710,7 @@ button { font: inherit; cursor: pointer; }
 }
 
 @media (max-width: 640px) {
-  :root { --header-h: 72px; }
+  :root { --header-h: 90px; }
   .container { padding: 0 16px; }
   .topbar__info span:not(:first-child) { display: none; }
   .topbar__social { display: none; }
@@ -717,6 +719,7 @@ button { font: inherit; cursor: pointer; }
   .logo__mark { width: 46px; }
   .logo__text strong { font-size: 1.08rem; }
   .logo__text small { font-size: .66rem; line-height: 1.3; }
+  .logo__text .logo__registro { font-size: .58rem; }
   .hero__actions .btn, .contato__actions .btn { width: 100%; }
   .hero__floating { padding: 10px 14px; }
   .hero__floating i { width: 36px; height: 36px; font-size: .95rem; }
@@ -735,4 +738,9 @@ button { font: inherit; cursor: pointer; }
   .sobre__quote { padding: 22px 18px 6px 22px; font-size: 1rem; }
   .sobre__media { margin-right: 14px; }
   .sobre__media::before { inset: 14px -14px -14px 14px; }
+}
+
+/* telas muito estreitas: o registro ocupa três linhas */
+@media (max-width: 360px) {
+  :root { --header-h: 102px; }
 }
