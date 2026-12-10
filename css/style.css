@@ -34,7 +34,7 @@
   --fonte-titulo: "Playfair Display", Georgia, serif;
   --fonte: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
   --raio: 18px;
-  --header-h: 84px;
+  --header-h: 96px;
 }
 
 /* ---------- Base ---------- */
@@ -149,18 +149,18 @@ button { font: inherit; cursor: pointer; }
   transition: box-shadow .3s, border-color .3s;
 }
 .header.is-scrolled { box-shadow: var(--sombra-sm); border-color: var(--linha); }
-.header__inner { display: flex; align-items: center; gap: 28px; height: var(--header-h); }
+.header__inner { display: flex; align-items: center; gap: 24px; height: var(--header-h); }
 
 .logo { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
 .logo__mark { width: 70px; }
 .logo__text { display: flex; flex-direction: column; line-height: 1.25; }
 .logo__text strong { font-family: var(--fonte-titulo); font-size: 1.3rem; font-weight: 600; color: var(--azul); }
-.logo__text small { font-size: .74rem; letter-spacing: .02em; color: var(--texto-suave); }
-.logo__text .logo__registro { margin-top: 3px; font-size: .66rem; letter-spacing: 0; }
+.logo__text small { font-size: .8rem; letter-spacing: .02em; color: var(--texto-suave); }
+.logo__text .logo__registro { margin-top: 4px; font-size: .74rem; letter-spacing: 0; }
 .logo__registro span { white-space: nowrap; }
 
 .nav { margin-left: auto; }
-.nav__list { display: flex; gap: 26px; }
+.nav__list { display: flex; gap: 20px; }
 .nav__link { position: relative; white-space: nowrap; font-size: .92rem; font-weight: 500; color: var(--texto); padding: 6px 0; transition: color .2s; }
 .nav__link::after {
   content: "";
@@ -710,7 +710,7 @@ button { font: inherit; cursor: pointer; }
 }
 
 @media (max-width: 640px) {
-  :root { --header-h: 90px; }
+  :root { --header-h: 100px; }
   .container { padding: 0 16px; }
   .topbar__info span:not(:first-child) { display: none; }
   .topbar__social { display: none; }
@@ -718,8 +718,8 @@ button { font: inherit; cursor: pointer; }
   .logo { gap: 10px; min-width: 0; flex-shrink: 1; }
   .logo__mark { width: 46px; }
   .logo__text strong { font-size: 1.08rem; }
-  .logo__text small { font-size: .66rem; line-height: 1.3; }
-  .logo__text .logo__registro { font-size: .58rem; }
+  .logo__text small { font-size: .7rem; line-height: 1.3; }
+  .logo__text .logo__registro { font-size: .64rem; }
   .hero__actions .btn, .contato__actions .btn { width: 100%; }
   .hero__floating { padding: 10px 14px; }
   .hero__floating i { width: 36px; height: 36px; font-size: .95rem; }
@@ -742,5 +742,5 @@ button { font: inherit; cursor: pointer; }
 
 /* telas muito estreitas: o registro ocupa três linhas */
 @media (max-width: 360px) {
-  :root { --header-h: 102px; }
+  :root { --header-h: 118px; }
 }
